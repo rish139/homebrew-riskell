@@ -2,8 +2,8 @@ class Riskell < Formula
   desc "Native macOS desktop shell: bars, hover cards and an extension kit"
   homepage "https://github.com/rish139/riskell"
   license "FSL-1.1-MIT"
-  url "https://github.com/rish139/riskell/archive/refs/tags/v0.4.0.tar.gz"
-  sha256 "35471a22d6792f2049e0177f745e60ae794cbaec21077e29e1f509d2a1e9d700"
+  url "https://github.com/rish139/riskell/archive/refs/tags/v0.4.1.tar.gz"
+  sha256 "897a96c8b5328a79128cc66dcc84b94553d9637466729eb0d2e289ef58b5ddef"
   head "https://github.com/rish139/riskell.git", branch: "main"
 
   depends_on macos: :sonoma
